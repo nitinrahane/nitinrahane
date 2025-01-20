@@ -1,6 +1,6 @@
 # Hello, I'm Nitin Rahane! 👋
 
-I am a web developer specializing in React.js, .NET, and Azure, and I have a strong background in building dynamic, responsive web applications.
+I am a web developer specializing in React.js, .NET, and Azure. I have a strong background in building dynamic, responsive web applications.
 
 ![Profile Image](https://nitinrahane.com/logo1.png)
 
