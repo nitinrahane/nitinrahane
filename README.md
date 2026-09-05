@@ -2,11 +2,11 @@
 
 🚀 **Senior Full-Stack Engineer | Technical Lead | Solution Architecture | .NET • Azure • React**
 
-I bring **12 years of software engineering experience** designing, modernizing, and delivering scalable enterprise applications across **healthcare, airlines, construction, lighting/IoT, and e-commerce**.
+I bring **12 years of software engineering experience** designing, modernizing, and delivering scalable enterprise applications across healthcare, airlines, construction, lighting/IoT, and e-commerce.
 
 My core strength is the **Microsoft ecosystem — C#, .NET, Azure, distributed systems, APIs, and cloud architecture — backed by strong React experience**. I work across hands-on engineering, technical design, architecture reviews, modernization strategy, mentoring, and delivery.
 
-I’m especially interested in solving problems around **legacy modernization, microservices, event-driven architecture, multi-tenant platforms, secure APIs, cloud scalability, observability, and AI-enabled engineering workflows**.
+I’m especially interested in solving problems around **legacy modernization, distributed systems, event-driven architecture, multi-tenant platforms, secure APIs, cloud scalability, observability, and AI-enabled engineering workflows**.
 
 ---
 
@@ -16,10 +16,10 @@ I’m especially interested in solving problems around **legacy modernization, m
 - ⚙️ **Backend Engineering** — C#, .NET, REST APIs, distributed systems and integration services
 - ☁️ **Azure Architecture** — App Services, Functions, Service Bus, API Management, Key Vault and cloud-native patterns
 - 🔄 **Modernization** — .NET Framework → modern .NET, modular monoliths, microservices and incremental migration
-- 📡 **Event-Driven Systems** — Azure Service Bus, messaging, asynchronous workflows, retries, idempotency and resiliency
+- 📡 **Event-Driven Systems** — messaging, asynchronous workflows, retries, idempotency, resiliency and backpressure
 - ⚛️ **Modern Frontends** — React, TypeScript and enterprise UI architecture
-- 🔐 **Security & Identity** — OAuth 2.0, OpenID Connect, JWT, secure API design and healthcare-focused security
-- 🤖 **AI-Enabled Engineering** — applying Copilot, ChatGPT, Cursor and agentic development workflows to engineering delivery
+- 🔐 **Security & Identity** — OAuth 2.0, OpenID Connect, JWT and secure API design
+- 🤖 **AI-Enabled Engineering** — applying Copilot, ChatGPT, Cursor and Codex across design, development, testing and review
 
 ---
 
@@ -43,20 +43,17 @@ I’m especially interested in solving problems around **legacy modernization, m
 ### DevOps & Engineering
 **Azure DevOps • GitHub • Git • CI/CD • Docker • IIS • AKS • Automated Testing • Code Reviews • Architecture Reviews**
 
-### AI-Assisted Engineering
-**GitHub Copilot • ChatGPT • Cursor • Codex • AI-assisted design, development, testing and review workflows**
-
 ---
 
-## 🏥 Current Engineering Focus — Healthcare Platforms
+## 🏥 Current Engineering Focus
 
-At **MROCorp**, I work on enterprise healthcare software where **security, interoperability, reliability, auditability, and large-scale data processing** are critical.
+I currently work on enterprise healthcare software where **security, interoperability, reliability, auditability, and large-scale data processing** are important engineering concerns.
 
 My work includes:
 
 - Modernizing legacy **.NET Framework applications toward modern .NET architectures**
-- Designing scalable APIs and backend services for healthcare workflows
-- Working with **HIPAA-sensitive systems, interoperability, FHIR/HL7-related integrations and secure data exchange**
+- Designing scalable APIs and backend services for enterprise workflows
+- Working with secure data exchange and interoperability patterns
 - Building asynchronous processing and integration workflows using **Azure messaging and cloud services**
 - Improving reliability through **logging, telemetry, observability, retries and resilient architecture patterns**
 - Contributing to architecture decisions, technical reviews and engineering standards
@@ -66,22 +63,37 @@ My work includes:
 
 ## 🌟 Selected Experience
 
-### 🏥 Healthcare — MROCorp / Nagarro
-- Enterprise healthcare platform modernization and backend architecture
+### 🏥 Healthcare
+- Enterprise platform modernization and backend architecture
 - Secure APIs, identity, auditing, interoperability and data-processing workflows
 - Legacy modernization with modern .NET, Azure and distributed-system patterns
 
-### 💡 Lighting & IoT — Lutron
+### 💡 Lighting & IoT
 - Modernized legacy applications across **.NET, React and Angular**
 - Worked on API modernization, authentication and scalable application architecture
 
-### ✈️ Airlines — BCG
+### ✈️ Airlines
 - Built data-intensive React applications and reusable enterprise UI components
 - Worked on high-performance dashboards and complex user workflows
 
-### 🛒 E-commerce — Digital Juice / BusyBoxx
+### 🛒 E-commerce
 - Built search and administration capabilities using **Elasticsearch and Redis**
 - Worked across backend APIs, performance optimization and application modernization
+
+---
+
+## 🚀 Selected Public Projects
+
+### [URL Shortener](https://github.com/nitinrahane/UrlShortener)
+A production-oriented full-stack application featuring authentication, PostgreSQL, analytics, custom aliases, access controls, rate limiting, testing and documented system design.
+
+### [NL2SQL — AI Powered Database Explorer](https://github.com/nitinrahane/nl2sql-app)
+A **.NET + React + AI** application that converts natural-language questions into validated SQL and supports multiple database engines with query visualization.
+
+### [E-Claim Distributed Systems POC](https://github.com/nitinrahane/e-claim-poc)
+A distributed-systems proof of concept using **.NET, Docker, RabbitMQ, PostgreSQL, MongoDB, Elasticsearch and identity infrastructure**.
+
+> More architecture-focused reference implementations are being added around Azure, distributed systems, multi-tenancy and event-driven processing.
 
 ---
 
@@ -109,15 +121,7 @@ My workflow commonly includes:
 
 **Brainstorm → Architecture → Plan → Tasks → Implementation → Testing → Review → Delivery**
 
-I have worked on improving adoption of tools such as **GitHub Copilot, ChatGPT, Cursor and Codex** while keeping engineering practices focused on architecture, maintainability, security and code quality.
-
----
-
-## 📈 GitHub Stats
-
-![Nitin's GitHub stats](https://github-readme-stats.vercel.app/api?username=nitinrahane&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrahane&layout=compact&theme=radical)
+I use tools such as **GitHub Copilot, ChatGPT, Cursor and Codex** while keeping engineering practices focused on architecture, maintainability, security and code quality.
 
 ---
 
@@ -138,7 +142,7 @@ I have worked on improving adoption of tools such as **GitHub Copilot, ChatGPT, 
 
 I enjoy roles where I can combine **hands-on engineering with architecture and technical leadership** — particularly **Senior/Staff Engineer, Technical Lead, Solution Architect, and Cloud/Application Architect** responsibilities.
 
-I’m particularly interested in challenging problems involving **.NET, Azure, distributed systems, modernization, healthcare platforms, cloud architecture and AI-enabled software engineering**.
+I’m particularly interested in challenging problems involving **.NET, Azure, distributed systems, modernization, cloud architecture and AI-enabled software engineering**.
 
 ---
 
@@ -154,5 +158,3 @@ I’m particularly interested in challenging problems involving **.NET, Azure, d
 ### ⚡ Beyond Code
 
 I enjoy **system design, architecture discussions, mentoring engineers, learning emerging technologies, and exploring practical ways AI can improve the software engineering lifecycle**.
-
-![Profile Views](https://komarev.com/ghpvc/?username=nitinrahane&style=flat-square&color=blue)
