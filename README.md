@@ -1,94 +1,158 @@
-# 👋 Hello, I'm Nitin Rahane  
+# 👋 Hello, I'm Nitin Rahane
 
-🚀 **Senior Full-Stack Engineer (11+ years)** specializing in **React, .NET 6/8, and Azure**.  
-I build **scalable, secure, and future-ready applications** with a strong architectural foundation — blending **proven engineering** with **AI-assisted productivity** (Copilot, ChatGPT, Cursor).  
+🚀 **Senior Full-Stack Engineer | Technical Lead | Solution Architecture | .NET • Azure • React**
 
-I’ve delivered for **Microsoft, BCG, Harman, Nagarro, Digital Juice, BusyBoxx, Lutron, McCarthy & Vaughn, and MROCorp** across industries: **Healthcare, Airlines, Construction, Lighting/IoT, and E-commerce**.  
+I bring **12 years of software engineering experience** designing, modernizing, and delivering scalable enterprise applications across **healthcare, airlines, construction, lighting/IoT, and e-commerce**.
 
----
+My core strength is the **Microsoft ecosystem — C#, .NET, Azure, distributed systems, APIs, and cloud architecture — backed by strong React experience**. I work across hands-on engineering, technical design, architecture reviews, modernization strategy, mentoring, and delivery.
 
-## 🛠️ Tech Stack
-
-**Frontend**  
-⚛️ React • TypeScript • MUI5 • TailwindCSS • TanStack (Table/Query/Virtual) • Angular  
-
-**Backend & APIs**  
-🖥️ .NET 6/8 • .NET Framework • C# • EF Core • Dapper • Node.js/Fastify  
-
-**Databases**  
-🗄️ SQL Server • MongoDB • Redis • Elasticsearch  
-
-**Cloud & DevOps**  
-☁️ Azure App Services • AKS (Pods) • Service Bus • APIM • Functions • IIS • Docker • CI/CD  
-
-**Architecture & Patterns**  
-🏗️ Clean Architecture • Microservices • Modular Monolith • Caching • Observability • Secure Auth (OpenID Connect, OAuth2, JWT)  
-
-**AI Tools**  
-⚡ GitHub Copilot • ChatGPT • Cursor AI (for faster, well-documented delivery)  
+I’m especially interested in solving problems around **legacy modernization, microservices, event-driven architecture, multi-tenant platforms, secure APIs, cloud scalability, observability, and AI-enabled engineering workflows**.
 
 ---
 
-## 🌟 Featured Projects
+## 🧭 What I Focus On
 
-### 💡 Lutron (Lighting/IoT)  
-- Migrated **legacy .NET Framework + Angular → React, Angular latest, and .NET 8**.  
-- Introduced **microservices** & secure token-based APIs.  
+- 🏗️ **Solution & Application Architecture** — scalable, maintainable, secure enterprise systems
+- ⚙️ **Backend Engineering** — C#, .NET, REST APIs, distributed systems and integration services
+- ☁️ **Azure Architecture** — App Services, Functions, Service Bus, API Management, Key Vault and cloud-native patterns
+- 🔄 **Modernization** — .NET Framework → modern .NET, modular monoliths, microservices and incremental migration
+- 📡 **Event-Driven Systems** — Azure Service Bus, messaging, asynchronous workflows, retries, idempotency and resiliency
+- ⚛️ **Modern Frontends** — React, TypeScript and enterprise UI architecture
+- 🔐 **Security & Identity** — OAuth 2.0, OpenID Connect, JWT, secure API design and healthcare-focused security
+- 🤖 **AI-Enabled Engineering** — applying Copilot, ChatGPT, Cursor and agentic development workflows to engineering delivery
 
-### ✈️ Airlines (BCG)  
-- Built **data-heavy React UIs** (ZBN, Pathfinder, Sentry).  
-- Delivered reusable component libraries and high-performance dashboards.  
+---
 
-### 🛒 E-commerce (Digital Juice / BusyBoxx)  
-- Search & admin tools with **Elasticsearch + Redis**.  
-- Faster content discovery, reduced infrastructure costs.  
+## 🛠️ Technology Stack
 
-### 🏥 Healthcare (MROCorp, Nagarro)  
-- Designed **HIPAA-compliant APIs** and secure modernization strategies.  
-- Logging, telemetry, and audit-first backend systems.  
+### Backend & APIs
+**C# • .NET 8/10 • ASP.NET Core • .NET Framework • REST APIs • EF Core • Dapper • WCF**
+
+### Frontend
+**React • TypeScript • JavaScript • MUI • Tailwind CSS • TanStack Query/Table • Angular**
+
+### Cloud & Integration
+**Microsoft Azure • App Services • Azure Functions • Service Bus • API Management • Key Vault • Entra ID • Azure Storage • Application Insights**
+
+### Architecture & Distributed Systems
+**Microservices • Modular Monolith • Domain-Driven Design • Event-Driven Architecture • CQRS • Clean Architecture • API-First Design • Multi-Tenant Systems • Caching • Rate Limiting • Resiliency • Observability**
+
+### Data
+**SQL Server • PostgreSQL • MongoDB • Redis • Elasticsearch • SQLite**
+
+### DevOps & Engineering
+**Azure DevOps • GitHub • Git • CI/CD • Docker • IIS • AKS • Automated Testing • Code Reviews • Architecture Reviews**
+
+### AI-Assisted Engineering
+**GitHub Copilot • ChatGPT • Cursor • Codex • AI-assisted design, development, testing and review workflows**
+
+---
+
+## 🏥 Current Engineering Focus — Healthcare Platforms
+
+At **MROCorp**, I work on enterprise healthcare software where **security, interoperability, reliability, auditability, and large-scale data processing** are critical.
+
+My work includes:
+
+- Modernizing legacy **.NET Framework applications toward modern .NET architectures**
+- Designing scalable APIs and backend services for healthcare workflows
+- Working with **HIPAA-sensitive systems, interoperability, FHIR/HL7-related integrations and secure data exchange**
+- Building asynchronous processing and integration workflows using **Azure messaging and cloud services**
+- Improving reliability through **logging, telemetry, observability, retries and resilient architecture patterns**
+- Contributing to architecture decisions, technical reviews and engineering standards
+- Mentoring engineers and promoting **AI-enabled software development practices**
+
+---
+
+## 🌟 Selected Experience
+
+### 🏥 Healthcare — MROCorp / Nagarro
+- Enterprise healthcare platform modernization and backend architecture
+- Secure APIs, identity, auditing, interoperability and data-processing workflows
+- Legacy modernization with modern .NET, Azure and distributed-system patterns
+
+### 💡 Lighting & IoT — Lutron
+- Modernized legacy applications across **.NET, React and Angular**
+- Worked on API modernization, authentication and scalable application architecture
+
+### ✈️ Airlines — BCG
+- Built data-intensive React applications and reusable enterprise UI components
+- Worked on high-performance dashboards and complex user workflows
+
+### 🛒 E-commerce — Digital Juice / BusyBoxx
+- Built search and administration capabilities using **Elasticsearch and Redis**
+- Worked across backend APIs, performance optimization and application modernization
+
+---
+
+## 🧠 Architecture Topics I Work With
+
+```text
+Distributed Systems        Event-Driven Architecture
+Microservices              Domain-Driven Design
+CQRS                       Modular Monoliths
+Multi-Tenant Platforms     API Design
+Azure Service Bus          Messaging & Queues
+Rate Limiting              Retry / Backoff / Idempotency
+Caching                    Observability
+Identity & Security        Legacy Modernization
+Cloud Architecture         Scalability & Reliability
+```
+
+---
+
+## 🤖 AI-Enabled Engineering
+
+I use AI as an engineering accelerator rather than just a code generator.
+
+My workflow commonly includes:
+
+**Brainstorm → Architecture → Plan → Tasks → Implementation → Testing → Review → Delivery**
+
+I have worked on improving adoption of tools such as **GitHub Copilot, ChatGPT, Cursor and Codex** while keeping engineering practices focused on architecture, maintainability, security and code quality.
 
 ---
 
 ## 📈 GitHub Stats
 
-![Nitin's GitHub stats](https://github-readme-stats.vercel.app/api?username=nitinrahane&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrahane&layout=compact&theme=radical)  
+![Nitin's GitHub stats](https://github-readme-stats.vercel.app/api?username=nitinrahane&show_icons=true&theme=radical)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrahane&layout=compact&theme=radical)
 
 ---
 
-## 🔭 Currently Working On
-- Modernizing **.NET Framework → .NET 8** apps for scalability & security.  
-- Building **React dashboards** with enterprise-grade UIs.  
-- Deployments on **Azure (App Services, AKS, IIS)** with CI/CD.  
-- Leveraging **AI-assisted workflows** for faster delivery.  
-
-## 🌱 Currently Learning
-- Advanced **.NET 8 architecture patterns** (microservices, modular monoliths).  
-- **Cloud-native Azure solutions** (AKS, Service Bus, Functions).  
-- Enhanced **AI tooling** integration in dev workflows.  
-
-## 👯 Open to Collaborate On
-- Open-source **React + .NET** projects.  
-- Cloud & DevOps initiatives (Azure, Docker, CI/CD).  
-- AI-enhanced developer tools & productivity boosters.  
-
 ## 💬 Ask Me About
-- **.NET modernization strategies**  
-- **React frontends with clean architecture**  
-- **Cloud deployments** (IIS, Azure App Services, AKS)  
-- **Identity/auth migrations** (Custom → OIDC/JWT)  
+
+- Designing scalable applications with **.NET and Azure**
+- **System design and distributed systems**
+- Migrating **legacy .NET Framework applications to modern .NET**
+- **Microservices vs modular monolith** architecture decisions
+- **Event-driven architecture and Azure Service Bus**
+- Designing secure enterprise APIs
+- React architecture for enterprise applications
+- Engineering productivity with **AI-assisted development**
+
+---
+
+## 🎯 Professional Direction
+
+I enjoy roles where I can combine **hands-on engineering with architecture and technical leadership** — particularly **Senior/Staff Engineer, Technical Lead, Solution Architect, and Cloud/Application Architect** responsibilities.
+
+I’m particularly interested in challenging problems involving **.NET, Azure, distributed systems, modernization, healthcare platforms, cloud architecture and AI-enabled software engineering**.
 
 ---
 
 ## 📫 Connect With Me
-- [🌐 Personal Website](https://nitinrahane.com)  
-- [💼 LinkedIn](https://www.linkedin.com/in/nitinrahane)  
-- [📧 Email](mailto:contact@nitinrahane.com)  
-- [🐙 GitHub](https://github.com/nitinrahane)  
+
+- 🌐 [nitinrahane.com](https://nitinrahane.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/nitinrahane)
+- 📧 [contact@nitinrahane.com](mailto:contact@nitinrahane.com)
+- 🐙 [GitHub](https://github.com/nitinrahane)
 
 ---
 
-## ⚡ Fun Fact
-I combine **architecture-first engineering** with **AI-assisted coding** to ship solutions **faster, cleaner, and future-ready**. Outside of work, I enjoy reading tech blogs, mentoring developers, and exploring the latest trends in AI and cloud computing.  
+### ⚡ Beyond Code
 
-![Profile Views](https://komarev.com/ghpvc/?username=nitinrahane&style=flat-square&color=blue)  
+I enjoy **system design, architecture discussions, mentoring engineers, learning emerging technologies, and exploring practical ways AI can improve the software engineering lifecycle**.
+
+![Profile Views](https://komarev.com/ghpvc/?username=nitinrahane&style=flat-square&color=blue)
