@@ -2,7 +2,7 @@
 
 **I design and build systems that scale.** I work with C#, .NET, Azure and React, and I’m based in Pune, India.
 
-As Senior Advisor, Software Engineering at MRO, I guide four engineering teams across six healthcare platforms. I also write the services behind them. One system I designed and built cut the time to log a medical-record request from **up to 48 hours to about 3 minutes**. [Follow a request from inbox to intake](https://nitinrahane.com/projects/medical-record-intake).
+As Senior Advisor, Software Engineering at MRO, I guide four engineering teams across healthcare platforms. I also write the services behind them. One system I designed and built cut the time to log a medical-record request from **up to 48 hours to about 3 minutes**. [Follow a request from inbox to intake](https://nitinrahane.com/projects/medical-record-intake).
 
 [Portfolio](https://nitinrahane.com/) · [Interactive architecture diagrams](https://nitinrahane.com/architecture) · [Engineering notes](https://nitinrahane.com/blog) · [LinkedIn](https://www.linkedin.com/in/nitinrahane)
 
